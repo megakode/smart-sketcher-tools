@@ -85,7 +85,7 @@ async def sendimage(ctx,filename):
 
                 # Convert to RGB565
                 byte1 = (r & 0xf8) | (g>>5)
-                byte2 = ( (g & 0x1c) << 3 ) | (g>>3)
+                byte2 = ((g & 0x1c) << 3) | (b >> 3)
 
                 line_data.append(byte1)
                 line_data.append(byte2)
